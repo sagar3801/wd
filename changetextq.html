@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JQ Ex</title>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    </head>
+    <body>
+        <h1>Welcome to my Page.</h1>
+        <hr/>
+        <h2>Hello INCAPP</h2>
+        <p id="para">This is Rahul Chauhan.</p>
+        <h2>Lorem ipsum dolor sit amet.</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, laboriosam!</p>
+        <button id="b1">Click</button>
+    </body>
+    <script>
+        $(document).ready(function(){
+            $("#b1").click(function(){
+                $("h2").text("Hi INDIA.");
+                $("#para").text("I am Web Developer & Designer.");
+            });
+        });
+    </script>
+</html>

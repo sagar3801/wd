@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JQ Ex</title>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    </head>
+    <body>
+        <h1>Welcome to my Page.</h1>
+        <hr/>
+        <button id="b1">Click</button>
+        <div>
+            <h2>Hello INCAPP</h2>
+            <p>This is Rahul Chauhan.</p>
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, rerum!</p>
+        <div>
+            <h4>kjhfdhskjfhkjdasfkjds</h4>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laudantium, amet.</p>
+        </div>
+    </body>
+    <script>
+        $(document).ready( function(){
+            $("#b1").click( function(){
+                $("div").slideToggle();
+                // $("div").slideToggle(2000);
+            });
+        });
+    </script>
+</html>

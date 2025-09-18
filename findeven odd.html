@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JQ Ex</title>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    </head>
+    <body>
+        <h1>Welcome to my Page.</h1>
+        <hr/>
+        <input type="number" id="num" placeholder="Enter a number"/>
+        <br/><br/>
+        <button id="b1">Find Even ODD</button>
+        <p id='para'></p>
+    </body>
+    <script>
+        $(document).ready(function(){
+            $("#b1").click(function(){
+                var a=parseInt($("#num").val());
+                if(a%2==0){
+                    $("#para").text(a+" is Even");
+                }else{
+                    $("#para").text(a+" is ODD");
+                }
+            });
+        });
+    </script>
+</html>
